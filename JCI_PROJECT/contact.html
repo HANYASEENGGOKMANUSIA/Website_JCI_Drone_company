@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - JCI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar-container">
+            <div class="logo">JCI</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="forum.html">Forum</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                    <li><a href="login.html" id="nav-login">Login</a></li>
+                </ul>
+            </nav>
+            <div class="burger"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h2>Get In Touch</h2>
+            <p style="text-align: center; color: #aaa; margin-bottom: 20px;">Have questions about SkyVision X7? We are here to help.</p>
+
+            <div id="error-message" style="display:none; margin-bottom: 20px; padding: 15px; border: 1px solid red; background-color: rgba(255,0,0,0.1); border-radius: 5px;"></div>
+
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="e.g. 08123456789">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="text" id="email" placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Topic</label>
+                    <select id="category">
+                        <option value="" disabled selected>-- Select a Topic --</option>
+                        <option value="support">Technical Support</option>
+                        <option value="sales">Sales Inquiry</option>
+                        <option value="partnership">Partnership</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="agreement">
+                    <label for="agreement">I agree to JCI Terms of Service and Privacy Policy.</label>
+                </div>
+
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 JCI Drone Company.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="assets/images/ig.png" alt="Instagram">
+            </a>
+            
+            <a href="https://www.youtube.com/" target="_blank">
+                <img src="assets/images/YT.png" alt="YouTube">
+            </a>
+        </div>
+    </footer>
+
+    <script src="assets/js/database.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum - JCI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar-container">
+            <div class="logo">JCI</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="forum.html" class="active">Forum</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="login.html" id="nav-login">Login</a></li>
+                </ul>
+            </nav>
+            <div class="burger"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div>
+        </div>
+    </header>
+
+    <main class="forum-container">
+        
+        <section class="forum-feed" style="width: 100%;">
+            <h2>Community Discussion</h2>
+
+            <div class="filter-container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;">
+                
+                <div class="category-filter" style="margin-bottom: 0;">
+                    <button class="filter-btn active" onclick="filterPosts('All')">All</button>
+                    <button class="filter-btn" onclick="filterPosts('General')">🔥 General</button>
+                    <button class="filter-btn" onclick="filterPosts('Photography')">📷 Photo</button>
+                    <button class="filter-btn" onclick="filterPosts('Technical')">🛠️ Support</button>
+                    <button class="filter-btn" onclick="filterPosts('Racing')">🏁 Racing</button>
+                </div>
+
+                <div class="sort-box">
+                    <select id="sort-select" onchange="changeSort(this.value)">
+                        <option value="newest">🕒 Terbaru (Newest)</option>
+                        <option value="oldest">🕒 Terlama (Oldest)</option>
+                        <option value="views-desc">👁️ Views (Banyak ➝ Sedikit)</option>
+                        <option value="views-asc">👁️ Views (Sedikit ➝ Banyak)</option>
+                        <option value="shares-desc">➦ Shares (Banyak ➝ Sedikit)</option>
+                        <option value="shares-asc">➦ Shares (Sedikit ➝ Banyak)</option>
+                        <option value="comments-desc">💬 Comments (Banyak ➝ Sedikit)</option>
+                        <option value="comments-asc">💬 Comments (Sedikit ➝ Banyak)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="create-post-box">
+                <h3>Create New Post</h3>
+                
+                <input type="text" id="post-title" placeholder="Topic Title...">
+                
+                <select id="post-category">
+                    <option value="" disabled selected>Select Category</option>
+                    <option value="General">🔥 General Discussion</option>
+                    <option value="Photography">📷 Aerial Photography</option>
+                    <option value="Technical">🛠️ Technical Support</option>
+                    <option value="Racing">🏁 Drone Racing</option>
+                </select>
+
+                <textarea id="post-content" rows="3" placeholder="What's on your mind?"></textarea>
+                <button id="btn-post" class="btn-buy" style="width: 100%;">Post Discussion</button>
+            </div>
+
+            <div id="new-posts-container"></div>
+        </section>
+
+        <div id="post-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+                
+                <div id="modal-post-body"></div>
+                
+                <hr style="border: 0; border-top: 1px solid #333; margin: 20px 0;">
+                
+                <h3>Comments</h3>
+                <div id="modal-comments-list"></div>
+
+                <div class="comment-input-box">
+                    <input type="text" id="new-comment-text" placeholder="Write a comment...">
+                    <button class="btn-buy" onclick="submitComment()">Send</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 JCI Drone Company.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="assets/images/ig.png" alt="Instagram">
+            </a>
+            
+            <a href="https://www.youtube.com/" target="_blank">
+                <img src="assets/images/YT.png" alt="YouTube">
+            </a>
+        </div>
+    </footer>
+
+    <script src="assets/js/database.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

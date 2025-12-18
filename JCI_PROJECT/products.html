@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - JCI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar-container">
+            <div class="logo">JCI</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="forum.html">Forum</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="login.html" id="nav-login">Login</a></li>
+                </ul>
+            </nav>
+            <div class="burger"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Our Drones</h1>
+            <p>Explore the best aerial technology in the market.</p>
+        </section>
+
+        <section id="admin-product-panel" style="display: none; max-width: 600px; margin: 0 auto 40px auto;">
+            <div class="create-post-box" style="border: 2px solid #00eaff;">
+                <h3 style="text-align: center;">[ADMIN] Add New Product</h3>
+                <input type="text" id="prod-name" placeholder="Product Name">
+                <input type="text" id="prod-desc" placeholder="Short Description">
+                <input type="text" id="prod-img" placeholder="Image Path">
+                <button id="btn-add-prod" class="btn-buy" style="width: 100%;">Add Product</button>
+            </div>
+        </section>
+
+        <section class="product-grid" id="product-container">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 JCI Drone Company.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="assets/images/ig.png" alt="Instagram">
+            </a>
+            
+            <a href="https://www.youtube.com/" target="_blank">
+                <img src="assets/images/YT.png" alt="YouTube">
+            </a>
+        </div>
+    </footer>
+
+    <script src="assets/js/database.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - JCI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar-container">
+            <div class="logo">JCI</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="forum.html">Forum</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="login.html" id="nav-login" class="active">Login</a></li>
+                </ul>
+            </nav>
+            <div class="burger"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div>
+        </div>
+    </header>
+    <main>
+        <section class="login-section">
+            <div class="login-box">
+                <h2>Member Login</h2>
+                <div id="login-error" style="display:none; color: red; margin-bottom: 10px;"></div>
+                <form id="loginForm">
+                    <input type="text" id="username" placeholder="Username">
+                    <input type="password" id="password" placeholder="Password">
+                    <button type="submit" class="btn-buy" style="width:100%;">LOG IN</button>
+                    <div style="margin-top: 15px; font-size: 0.9rem;">
+                        <a href="forgot.html" style="color: #aaa;">Forgot Password?</a>
+                    </div>
+                    <p style="margin-top: 10px; color: #888;">No account? <a href="register.html" style="color: #00eaff;">Register</a></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2025 JCI Drone.</p></footer>
+    <script src="assets/js/database.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
